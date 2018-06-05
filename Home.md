@@ -1,1 +1,1 @@
-Welcome to the Cosplayer wiki!
+For troubleshooting compatibility issues, please visit the [Version-Incompatibility](https://github.com/TeraProxy/Cosplayer/wiki/Version-Incompatibility) page.
