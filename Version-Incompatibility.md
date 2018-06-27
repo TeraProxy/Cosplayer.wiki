@@ -14,8 +14,5 @@ If you still get this error afterwards it is highly likely that you are using El
 If you are using a 64-bit OS, please install the latest 64-bit Node.JS (Current NOT LTS) from here: https://nodejs.org/en/
 
 If you are on a 32-bit OS... uh-oh! There's no precompiled file available for your system. Don't worry though, there's still a way to make this work!
-1. Delete the "[tera-proxy]\bin\node_modules\Cosplayer\mouse.node" file.
-2. Open a command prompt, navigate to an empty folder outside of your tera-proxy (e.g. your Desktop) and then type "npm install win-mouse".
-3. A "node_modules" folder is created. Navigate to ".\node_modules\win-mouse\build\Release".
-4. Rename the "addon.node" file to "mouse.node" and overwrite the old "mouse.node" in your Cosplayer folder with it.
-5. You can delete the created "node_modules" folder afterwards.
+1. Open a command prompt, navigate to a folder outside of your tera-proxy and then type "npm install win-mouse".
+2. Move the created "node_modules" folder into "[tera-proxy]\bin\node_modules\Cosplayer" and overwrite the old files.
