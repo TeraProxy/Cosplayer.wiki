@@ -4,13 +4,13 @@ To use your mouse input in the Dressing Room, Cosplayer is using a c++ dependenc
 If Cosplayer sends you a warning about a compatibility problem, here is what you can do to resolve it:
 
 ### Your current Node.JS version is not compatible with Cosplayer
-Please install the latest Node.JS (Current NOT LTS) from here: https://nodejs.org
+Please install Node.JS 10 from here: https://nodejs.org
 
 If you still get this error afterwards it is highly likely that you are using Electron to start up your tera-proxy (e.g. when you used Arborean Apparel before). Electron uses its own Node.JS version which might not be compatible.
 1. Make sure you are not starting your proxy with "ElectronStart.bat".
 2. If you are not using Electron anymore, you might want to delete the "[tera-proxy]\node_modules\electron" folder.
 
 ### 32-bit Node.JS is not compatible with Cosplayer
-If you are using a 64-bit OS, please install the latest 64-bit Node.JS (Current NOT LTS) from here: https://nodejs.org
+If you are using a 64-bit OS, please install 64-bit Node.JS 10 from here: https://nodejs.org
 
 If you are on a 32-bit OS... uh-oh! There's no precompiled file available for your system. Please open an issue here: https://github.com/TeraProxy/Cosplayer/issues
